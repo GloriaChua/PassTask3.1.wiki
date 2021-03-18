@@ -60,3 +60,19 @@ Brawl Stars' audio styles changes over time depending on the theme of the season
 
 
 # Game Screen and Flow
+
+[[images/figure1.jpeg]]
+
+This is the UI when the user has finish loading into the game, also 
+
+[[images/figure2.jpeg]]
+
+hsbkhxsbdchjdsb
+
+[[images/figure3.jpeg]]
+
+jsbckjasdbcks
+
+[[images/figure4.jpeg | height=480px]]
+
+bckacbksbcikbeui
