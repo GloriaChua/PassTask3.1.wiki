@@ -61,6 +61,8 @@ Brawl Stars' audio styles changes over time depending on the theme of the season
 
 # Game Screen and Flow
 
+[[images/figure7.jpeg | height=500px]]
+
 [[images/figure1.jpeg]]
 
 This is the UI when the user has finish loading into the game, also known as the Home page. There are many options that can be found on the home page.
@@ -84,3 +86,6 @@ This is the in-game UI. There are joysticks and buttons on the left and right of
 [[images/figure6.jpeg | height=490px]]
 
 This shows whether the users' team won or lost the match.
+
+
+
