@@ -35,7 +35,7 @@
 [[images/image4.jpeg | height=200px]]
 
 
-## **Brawl Stars**
+# **Brawl Stars**
 
 
 [[images/Main.jpeg]]
