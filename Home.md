@@ -4,22 +4,38 @@
 
 * Gloria Chua
 
-[[images/image1.jpeg]]
+* Age : 21
+
+* Education Level : Bachelor of Computer Science
+
+[[images/image1.jpeg | height=200px]]
 
 * Richard Ting
 
-[[images/image2.jpeg]]
+* Age : 20
+
+* Education Level : Bachelor of Computer Science
+
+[[images/image2.jpeg | height=200px]]
 
 * Hiew Ly Ken
 
-[[images/image3.jpeg]]
+* Age : 21
+
+* Education Level : Bachelor of Computer Science
+
+[[images/image3.jpeg | height=200px]]
 
 * Kenny Wong
 
-[[images/image4.jpeg]]
+* Age : 21
+
+* Education Level : Bachelor of Computer Science
+
+[[images/image4.jpeg | height=200px]]
 
 
-**Brawl Stars**
+## **Brawl Stars**
 
 
 [[images/Main.jpeg]]
