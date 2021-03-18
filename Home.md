@@ -63,6 +63,8 @@ Brawl Stars' audio styles changes over time depending on the theme of the season
 
 [[images/figure7.jpeg | height=500px]]
 
+# User Interface
+
 [[images/figure1.jpeg]]
 
 This is the UI when the user has finish loading into the game, also known as the Home page. There are many options that can be found on the home page.
