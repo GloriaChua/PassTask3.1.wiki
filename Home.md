@@ -91,3 +91,13 @@ This shows whether the users' team won or lost the match.
 Fast-paced 3v3 multiplayer and battle royale made for mobile! Play with friends or solo across a variety of game modes in under three minutes.
 For the gameplay of the most popular which is brawl ball. Which is a 3v3 soccer game, whichever teams scores 2 points would win the matches. If 2 minutes has passed and both team is tied , the match will enter into an overtime matches. Difference characters has their own unique abilities and ultimates. Characters can be obtain through treasure box or can be purchase from the store with cash. If there is a player disconnected , AI will take over the place and play for the player until the player reconnects.
 
+Another popular mode which is special are called gem grab, the mode are about collecting gems, its a 3v3 which has a gem spawner in the middle, players in both team has to compete against each other in order to take the gem, whichever team that collect the most gems in 2 minutes win the matches. If a member dies , the gem the player collects will drop and their team members will have to protect it from the enemy team. When one team has higher gems collected and the time is almost up, the music will change into a more nerve-racking.
+
+
+# Assets
+- shooting sound effect 
+- explosion sound effect 
+- winning sound effect
+- losing sound effect 
+- different characters/brawlers images 
+- different game mode environment images
