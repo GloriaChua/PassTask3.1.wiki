@@ -93,7 +93,7 @@ For the gameplay of the most popular which is brawl ball. Which is a 3v3 soccer 
 
 Another popular mode which is special are called gem grab, the mode are about collecting gems, its a 3v3 which has a gem spawner in the middle, players in both team has to compete against each other in order to take the gem, whichever team that collect the most gems in 2 minutes win the matches. If a member dies , the gem the player collects will drop and their team members will have to protect it from the enemy team. When one team has higher gems collected and the time is almost up, the music will change into a more nerve-racking.
 
-## ## Assests 
+## Assests 
 - shooting sound effect 
 - explosion sound effect 
 - winning sound effect
