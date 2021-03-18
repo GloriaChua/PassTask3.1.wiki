@@ -81,7 +81,7 @@ This is the matchmaking page. Users will come across this matchmaking page after
 
 [[images/figure4.jpeg | height=480px]]
 
-This is the in-game UI. There are joysticks and buttons on the left and right of the screens for the users to control their brawler's movements. 
+This is the in-game UI. There are joysticks and buttons on the left and right of the screens for the users to control their brawler's movements. The player is able to move their brawler with the joystick on the left side of the screen. As for the red button, it is for the brawler to shoot its attack. If the user drags the red button, they are able to aim their brawler's attack. The skull icon with the yellow circle around it is the Ultimate skill. Once the ultimate skill is all charged up, it will start blinking to notify the users that it is ready to be used on enemies. When the brawlers shoot their attacks or when the attacks hit the enemies, it will have explosions sound effects. 
 
 [[images/figure6.jpeg | height=490px]]
 
