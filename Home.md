@@ -87,4 +87,7 @@ This is the in-game UI. There are joysticks and buttons on the left and right of
 
 This shows whether the users' team won or lost the match.
 
+# Gameplay
+Fast-paced 3v3 multiplayer and battle royale made for mobile! Play with friends or solo across a variety of game modes in under three minutes.
+For the gameplay of the most popular which is brawl ball. Which is a 3v3 soccer game, whichever teams scores 2 points would win the matches. If 2 minutes has passed and both team is tied , the match will enter into an overtime matches. Difference characters has their own unique abilities and ultimates. Characters can be obtain through treasure box or can be purchase from the store with cash. If there is a player disconnected , AI will take over the place and play for the player until the player reconnects.
 
