@@ -58,3 +58,5 @@ Brawl Stars' visual styles are simply colourful and animations of cartoons.
 
 Brawl Stars' audio styles changes over time depending on the theme of the season. The theme song changes and follows the theme season of the particular month. As for the sound effects, it depends on what weapons the brawlers use. 
 
+
+# Game Screen and Flow
