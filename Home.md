@@ -63,22 +63,24 @@ Brawl Stars' audio styles changes over time depending on the theme of the season
 
 [[images/figure1.jpeg]]
 
-This is the UI when the user has finish loading into the game, also 
+This is the UI when the user has finish loading into the game, also known as the Home page. There are many options that can be found on the home page.
 
 [[images/figure2.jpeg]]
 
-hsbkhxsbdchjdsb
+This is the user's profile for the game. It displays the user's username and id for the game. Furthermore, it also records and displays the highest trophies/levels of the user. 
 
 [[images/figure3.jpeg]]
 
-jsbckjasdbcks
+This is where the users are able to choose the game modes/events that want to play. 
 
 [[images/figure5.jpeg | height=500px]]
 
-aefefwefwefw
+This is the matchmaking page. Users will come across this matchmaking page after they hit the button "PLAY" on the bottom right of the screen.
 
 [[images/figure4.jpeg | height=480px]]
 
-bckacbksbcikbeui
+This is the in-game UI. There are joysticks and buttons on the left and right of the screens for the users to control their brawler's movements. 
 
-[[images/figure6.jpeg | height=480px]]
+[[images/figure6.jpeg | height=490px]]
+
+This shows whether the users' team won or lost the match.
