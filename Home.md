@@ -81,3 +81,4 @@ aefefwefwefw
 
 bckacbksbcikbeui
 
+[[images/figure6.jpeg | height=480px]]
